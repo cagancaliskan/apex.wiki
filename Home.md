@@ -1,7 +1,7 @@
 # F1 Race Strategy Workbench
 
 <p align="center">
-  <img src="docs/images/logo.png" alt="Race Strategy Workbench" width="200">
+  <img src="images/logo.png" alt="Race Strategy Workbench" width="200">
 </p>
 
 <p align="center">
@@ -35,14 +35,14 @@ The **F1 Race Strategy Workbench** is a professional-grade application for real-
 
 | Document | Description |
 |----------|-------------|
-| [**Quick Start**](docs/QUICKSTART.md) | All commands to run the application |
-| [**Architecture**](docs/ARCHITECTURE.md) | System design and components |
-| [**API Reference**](docs/API.md) | Complete REST & WebSocket API |
-| [**Development**](docs/DEVELOPMENT.md) | Developer setup and guidelines |
-| [**Deployment**](docs/DEPLOYMENT.md) | Docker, Kubernetes, cloud deployment |
-| [**User Guide**](docs/USER_GUIDE.md) | End-user features documentation |
-| [**Python SDK**](docs/SDK.md) | Programmatic access to the API |
-| [**Troubleshooting**](docs/TROUBLESHOOTING.md) | Common issues and fixes |
+| [**Quick Start**](Quick-Start) | All commands to run the application |
+| [**Architecture**](Architecture) | System design and components |
+| [**API Reference**](API-Reference) | Complete REST & WebSocket API |
+| [**Development**](Development-Guide) | Developer setup and guidelines |
+| [**Deployment**](Deployment) | Docker, Kubernetes, cloud deployment |
+| [**User Guide**](User-Guide) | End-user features documentation |
+| [**Python SDK**](Python-SDK) | Programmatic access to the API |
+| [**Troubleshooting**](Troubleshooting) | Common issues and fixes |
 
 ---
 
@@ -64,7 +64,7 @@ python run.py
 
 **Open:** http://localhost:8000
 
-For detailed setup instructions, see [Quick Start Guide](docs/QUICKSTART.md).
+For detailed setup instructions, see [Quick Start Guide](Quick-Start).
 
 ---
 
@@ -141,7 +141,7 @@ Key environment variables:
 | `RSW_LOG_LEVEL` | `INFO` | Logging level |
 | `OPENF1_BASE_URL` | `https://api.openf1.org/v1` | OpenF1 API URL |
 
-See [Deployment Guide](docs/DEPLOYMENT.md) for full configuration options.
+See [Deployment Guide](Deployment) for full configuration options.
 
 ---
 
@@ -167,13 +167,13 @@ See [Deployment Guide](docs/DEPLOYMENT.md) for full configuration options.
                     └─────────────────────────────────┘
 ```
 
-For detailed architecture, see [Architecture Documentation](docs/ARCHITECTURE.md).
+For detailed architecture, see [Architecture Documentation](Architecture).
 
 ---
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
+We welcome contributions! Please see our [Contributing Guide](Contributing) for details.
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -185,7 +185,7 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 
 ## 🔒 Security
 
-For security concerns, please see our [Security Policy](SECURITY.md).
+For security concerns, please see our [Security Policy](Security).
 
 ---
 
@@ -206,3 +206,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 <p align="center">
   Made with ❤️ for F1 fans and data enthusiasts
 </p>
+
+---
+**Next:** [[Quick-Start]]
