@@ -1,5 +1,3 @@
-[[images/logo.png|width=200]]
-
 ### 🏁 Start Here
 - [[Home]]
 - [[Quick Start|Quick-Start]]
